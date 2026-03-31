@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CustomGPS.MainPage" Title="GPS Finder">
+
+    <StackLayout Padding="20,20">
+        <Label Text="Location" FontSize="Title" Margin="0,0,0,10"/>
+        <Label x:Name="lblLong" Text="Lon: 11111111" Margin="20, 10, 0, 10" FontSize="Large"/>
+        <Label x:Name="lblLatt" Text="Lat: 222222222" Margin="20, 10, 0, 50" FontSize="Large"/>
+        
+        <Label Text="Address" FontSize="Title" Margin="0,0,0,10"/>
+        <Label x:Name="lblAddress1" Text="1825 N Bluemound" FontSize="Large" Margin="20, 10, 0, 10" />
+        <Label x:Name="lblAddress2" Text="Appleton, WI, 54912" FontSize="Large" Margin="20, 10, 0, 100"/>
+        
+        <Button Text="Update Location" Clicked="UpdateLocation_OnClicked"/>
+    </StackLayout>
+
+</ContentPage>
